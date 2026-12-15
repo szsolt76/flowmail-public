@@ -1,5 +1,17 @@
 # Változások
 
+## 3.0.2 – 2026-12-15
+- Válasz mindenkinek: a Címzett mezőbe a feladó és az eredeti címzettek kerülnek, a Másolatba az eredeti
+  másolatot kapók (a saját címed nélkül, ismétlés nélkül). Ha a levélből hiányoznának a címzettek, a
+  levéllistában tárolt címzettek pótolják. A saját elküldött leveledre válaszolva az eredeti címzettnek megy.
+  Asztali és Android.
+- Asztali: a levéllista feletti Frissítés gomb (F5) most teljes szinkront indít: minden fiók mappái és
+  olvasatlan-számai, minden fiók beérkezett levelei, a naptár és a szinkronizált FlowMail-adatok (címkék,
+  kitűzések) – nem csak az épp látott listát. Androidon a kézi frissítés a FlowMail-adatokat is szinkronizálja.
+- Új levél: mindig abból a fiókból indul, amelyikben épp állsz (a megnyitott mappa fiókja; vegyes nézetben a
+  kijelölt levélé). Asztali és Android.
+- Az asztali alkalmazásikon alsó sarkai is lekerekítettek (eddig szögletesek maradtak).
+
 ## 3.0.1 – 2026-12-14
 - Elküldött levelek: a levéllistában a feladó (te) helyett a címzettek látszanak („Címzett: Kiss Péter, Nagy
   Anna…”), az avatar az első címzetté. Így van a Piszkozatok mappában és a vegyes nézetekben (Kitűzött,
