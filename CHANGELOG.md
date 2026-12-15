@@ -1,5 +1,9 @@
 # Változások
 
+## 3.0.3 – 2026-12-15
+- Asztali: az F5 / Frissítés gombos szinkron állapota a bal alsó szinkronjelzőben látszik
+  („Szinkronizálás…”, majd „Szinkronizálva: óó:pp”), nem jelenik meg érte külön sáv az ablak alján.
+
 ## 3.0.2 – 2026-12-15
 - Válasz mindenkinek: a Címzett mezőbe a feladó és az eredeti címzettek kerülnek, a Másolatba az eredeti
   másolatot kapók (a saját címed nélkül, ismétlés nélkül). Ha a levélből hiányoznának a címzettek, a
