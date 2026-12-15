@@ -1,5 +1,10 @@
 # Változások
 
+## 3.0.4 – 2026-12-15
+- Asztali: megszűnt az ablak alján megjelenő állapotsáv. Minden állapotüzenet (levél elküldve, kitűzés,
+  áthelyezés, letöltés, keresés eredménye, kijelölés stb.) a bal alsó szinkronjelzőben látszik, a szinkron
+  állapota mellett.
+
 ## 3.0.3 – 2026-12-15
 - Asztali: az F5 / Frissítés gombos szinkron állapota a bal alsó szinkronjelzőben látszik
   („Szinkronizálás…”, majd „Szinkronizálva: óó:pp”), nem jelenik meg érte külön sáv az ablak alján.
