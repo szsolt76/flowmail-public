@@ -1,5 +1,27 @@
 # Változások
 
+## 3.0.5 – 2026-12-18
+- Kapcsolódási hibák javítása:
+  - IMAP (asztali): ha a kapcsolat menet közben szakad meg (a gép alvása, hálózatváltás, a szerver bontotta a
+    tétlen kapcsolatot), a FlowMail csendben újrakapcsolódik és megismétli a műveletet (lista, levél
+    megnyitása, olvasott/csillag/címke, szinkron) hibaablak helyett. Áthelyezést, törlést, küldést nem
+    ismétel meg automatikusan.
+  - IMAP (asztali): a „félig halott” kapcsolatot (alvás után) 10 mp alatt felismeri, nem várja ki a 30 mp-es
+    időkorlátot.
+  - IMAP (asztali): ha a levél elment, de az Elküldött mappába mentés nem sikerült, többé nem jelez
+    küldési hibát (korábban ilyenkor a levelet újraküldhették, és kétszer ment el).
+  - Microsoft 365: a tétlenül hagyott kapcsolat miatti „Connection aborted / RemoteDisconnected” hibánál
+    csendben újrapróbál; a bejelentkezés frissítése időkorlátot kapott (korábban elakadhatott, és a fiók
+    „lefagyott”).
+  - Google: a lekérdezések megszakadt kapcsolatnál, időtúllépésnél, SSL-hibánál és átmeneti szerverhibánál
+    újrapróbálnak (a küldés nem).
+  - Exchange (EWS): átmeneti kapcsolatszakadásnál, „szerver foglalt” válasznál legfeljebb kb. 1 percig
+    újrapróbál.
+  - CalDAV: a kérések időkorlátot kaptak (egy nem válaszoló szerver eddig örökre megakaszthatta a naptárat).
+  - A megmaradó kapcsolatszakadási hibák érthető magyar üzenetet kapnak.
+- Android (IMAP/Gmail): ha a kapcsolat menet közben szakad meg, egyszer újrakapcsolódik és megismétli a
+  műveletet.
+
 ## 3.0.4 – 2026-12-15
 - Asztali: megszűnt az ablak alján megjelenő állapotsáv. Minden állapotüzenet (levél elküldve, kitűzés,
   áthelyezés, letöltés, keresés eredménye, kijelölés stb.) a bal alsó szinkronjelzőben látszik, a szinkron
