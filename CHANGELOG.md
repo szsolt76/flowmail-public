@@ -1,5 +1,15 @@
 # Változások
 
+## 3.0.6 – 2026-12-21
+- Keresés (asztali):
+  - A keresés valóban leáll a Leállítás gombra: az automatikus frissítés többé nem indítja újra magától
+    (korábban percenként újraindult), és a még sorra nem került mappákban sem fut tovább a háttérben.
+  - Ha nincs találat (vagy a keresés leállt, hibára futott), az üres lista alatt is ott a „Továbbiak
+    keresése” gomb, mint Androidon.
+  - Keresés közben egy levél megnyitása után a lista nem ugrik vissza az elejére: a görgetés és a
+    kijelölt levél helyben marad (a kézi frissítés és a „Továbbiak keresése” is a meglévő találatok mellé
+    tölti be az újakat).
+
 ## 3.0.5 – 2026-12-18
 - Kapcsolódási hibák javítása:
   - IMAP (asztali): ha a kapcsolat menet közben szakad meg (a gép alvása, hálózatváltás, a szerver bontotta a
