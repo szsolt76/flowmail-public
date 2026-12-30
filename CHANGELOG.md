@@ -1,5 +1,17 @@
 # Változások
 
+## 3.0.8 – 2026-12-30
+- Mappák létrehozása, átnevezése és törlése (asztali és Android; IMAP, Gmail, Exchange, az asztalin Microsoft 365 is):
+  - Asztali: jobb kattintás egy mappán vagy a fiók nevén → „Új mappa…”, „Új almappa…”, „Átnevezés…”, „Mappa törlése…”.
+    Androidon ugyanez hosszan nyomva.
+  - A törölt mappa a leveleivel és almappáival együtt a Kukába (Törölt elemek) kerül; a Kukából törölve végleg
+    törlődik, erre külön figyelmeztet. Gmailben a mappa címke: a törlésekor a levelek megmaradnak.
+  - Átnevezés után a kedvencek, a kitűzött levelek és a legutóbbi célmappák is követik a mappát.
+  - A rendszermappák (Beérkezett, Elküldött, Kuka stb.) nem nevezhetők át és nem törölhetők.
+- Keresés (asztali): a keresés bezárása után mindig a normál lista jön vissza. Korábban, ha a keresőmezőt
+  előbb kiürítette (pl. a törlés gombbal), majd bezárta, a lista továbbra is a találatokat mutatta. A mező
+  kiürítése is befejezi a keresést, és a szerveren még futó keresés is leáll.
+
 ## 3.0.6 – 2026-12-21
 - Keresés (asztali):
   - A keresés valóban leáll a Leállítás gombra: az automatikus frissítés többé nem indítja újra magától
